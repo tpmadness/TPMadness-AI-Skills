@@ -82,6 +82,6 @@ Created by **TPMadness** Creative R and D Laboratory of bold ideas beyond the or
 
 
 
-<p align="center">
-  <img src="849.png" alt="TPMadness Creative Laboratory Stamp" width="220">
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/29dd1a15-6967-48e9-8ecd-43c898235ff2" alt="TPMadness Creative Laboratory Stamp" width="220">
 </p>
