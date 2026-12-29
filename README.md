@@ -79,3 +79,9 @@ Created by **TPMadness** Creative R and D Laboratory of bold ideas beyond the or
 2 При использовании идей и кода обязательно указывать автора TPMadness
 
 3 Переделка проектов в 18 плюс без разрешения запрещена Пожалуйста сначала напишите во вкладку Issues
+
+
+
+<p align="center">
+  <img src="849.png" alt="TPMadness Creative Laboratory Stamp" width="220">
+</p>
