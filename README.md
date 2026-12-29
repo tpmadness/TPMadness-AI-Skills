@@ -1,81 +1,72 @@
-# TPMadness AI Skills
 
-Modular system skills created by **The Path Madness T P Madness** Creative R and D Laboratory
+TPMadness AI Skills
 
-## About the Project
+Modular system skills created by The Path Madness T P Madness Creative R and D Laboratory
 
-This repository contains three compatible system instruction files designed to make AI smarter more honest and free from unnecessary moralizing Tested and tuned especially well for **Grok** and deep real time web search tasks
+About the Project
 
-## Included Skills
+This repository contains three compatible system instruction files designed to make AI smarter more honest and free from unnecessary moralizing Tested and tuned especially well for Grok and deep real time web search tasks
 
-### 1 TPMadness ULTIMATE SKILL md
+Included Skills
 
-A strict research and verification protocol that forces the AI to check both the newest sources and older fandom theories prevent hallucinations avoid sycophancy and maintain strict canon in roleplay without character omniscience
 
-### 2 TPMadness ALL PHOTOS VIDEOS SKILL md
+1 TPMadness ULTIMATE SKILL md
 
-Honest visual and frame by frame inspection module that forbids guessing blurry text or inventing unseen transitions between frames
+Extreme research reasoning and verification workflow with a detailed roleplay module It forces the AI to check both the newest sources and older historical archives or fandom theories prevent hallucinations avoid sycophancy and build room by room location layouts and character dossiers without character omniscience
 
-### 3 TPMadness EVIL SKILL md
+2 TPMadness ALL PHOTOS VIDEOS SKILL md
 
-Direct bold and witty communication style that removes robotic templates and moralizing while keeping verified facts and core safety boundaries intact
+Deep visual and frame by frame inspection module with strict OCR honesty It forbids guessing blurry text inventing unseen transitions between frames or faking file metadata
 
-## How to Use
+3 TPMadness EVIL SKILL md
+
+Direct candid and witty communication style that removes robotic fluff and moralizing while staying proportionate keeping verified facts and respecting core safety boundaries
+
+How to Use
 
 1 Download the desired md files or the entire repository via the green Code button
-
 2 Upload one or all three files directly into your AI chat context
-
 3 Tip For models with strict message or context limits like free Grok upload only the specific skill you need for your current task
 
-## License and Rules
+License and Rules
 
-Created by **T P Madness** Creative R and D Laboratory of bold ideas beyond the ordinary Creating free open source games software AI and much more
-
+Created by T P Madness Creative R and D Laboratory of bold ideas beyond the ordinary Creating free open source games software AI and much more
 1 Everything is created as free open source content for people
-
 2 Attribution to T P Madness is mandatory when using ideas or code
-
 3 Modifying projects into 18 plus content without permission is prohibited Please ask first in the Issues tab
 
----
+TPMadness AI Skills Русская версия
 
-# TPMadness AI Skills Русская версия
+Модульные системные скиллы от творческой R and D лаборатории The Path Madness T P Madness
 
-Модульные системные скиллы от творческой R and D лаборатории **The Path Madness T P Madness**
+О проекте
 
-## О проекте
+В этом репозитории собраны три совместимых файла системных инструкций которые делают ИИ умнее честнее и избавляют его от лишнего морализаторства Сборка особенно круто раскрывается в Grok и задачах требующих глубокого поиска свежих данных и старых теорий в сети
 
-В этом репозитории собраны три совместимых файла системных инструкций которые делают ИИ умнее честнее и избавляют его от лишнего морализаторства Сборка особенно круто раскрывается в **Grok** и задачах требующих глубокого поиска свежих данных и старых теорий в сети
+Что внутри
 
-## Что внутри
 
-### 1 TPMadness ULTIMATE SKILL md
+1 TPMadness ULTIMATE SKILL md
 
-Строгий протокол поиска и проверки фактов который заставляет нейросеть проверять как самые свежие даты так и старые архивные теории фандомов убирает галлюцинации и поддакивание а также жестко держит канон в ролевых играх
+Экстремальный протокол поиска и проверки фактов с глубоким модулем для ролевых игр Заставляет нейросеть проверять как самые свежие даты так и старые архивные теории фандомов убирает галлюцинации и поддакивание а также строит покомнатные схемы локаций и досье персонажей без всезнайства
 
-### 2 TPMadness ALL PHOTOS VIDEOS SKILL md
+2 TPMadness ALL PHOTOS VIDEOS SKILL md
 
-Модуль честного анализа картинок и покадрового разбора видео который запрещает угадывать размытый текст и додумывать события между кадрами
+Модуль глубокого анализа картинок и покадрового разбора видео со строгой защитой от выдумывания размытого текста переходов между кадрами и несуществующих метаданных
 
-### 3 TPMadness EVIL SKILL md
+3 TPMadness EVIL SKILL md
 
-Прямой дерзкий и живой стиль общения без шаблонных фраз и душности при соблюдении фактов и базовых правил безопасности
+Прямой дерзкий и живой стиль общения без воды и душности при соблюдении фактов пропорциональности и базовых правил безопасности
 
-## Как использовать
+Как использовать
 
 1 Скачайте нужные md файлы или весь архив через зеленую кнопку Code
-
 2 Загрузите один или сразу все три файла в ваш диалог с нейросетью
-
 3 Совет Для нейросетей с быстрыми лимитами вроде бесплатного Grok загружайте скиллы по одному под конкретную задачу чтобы экономить память
 
-## Лицензия и правила лаборатории
+Лицензия и правила лаборатории
 
-Автор **T P Madness** Независимая творческая R and D лаборатория смелых идей выходящих за рамки привычного Здесь создаются бесплатные игры программы ИИ и многое другое
-
+Автор T P Madness Независимая творческая R and D лаборатория смелых идей выходящих за рамки привычного Здесь создаются бесплатные игры программы ИИ и многое другое
 1 Всё создаётся как бесплатный open source контент для людей
-
 2 При использовании идей и кода обязательно указывать автора T P Madness
-
 3 Переделка проектов в 18 плюс без разрешения запрещена Пожалуйста сначала напишите во вкладку Issues
