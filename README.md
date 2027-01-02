@@ -84,6 +84,6 @@ Created by **TPMadness** Creative R and D Laboratory of bold ideas beyond the or
 
 <p align="left">
  <picture>
-  <img src="https://github.com/user-attachments/assets/29dd1a15-6967-48e9-8ecd-43c898235ff2" alt="Печать TPMadness Creative Labrador y" width="220">
+  <img src="https://github.com/user-attachments/assets/29dd1a15-6967-48e9-8ecd-43c898235ff2" alt="Печать TPMadness Creative Laboratory" width="220">
  </picture>
 </p>
